@@ -1,0 +1,305 @@
+/* ==========================================================================
+   1. Typographic Declarations & Subfolder Font Configuration (Group B)
+   ========================================================================== */
+@font-face {
+    font-family: 'DM Sans';
+    src: url('font/DMSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    src: url('font/DMSans-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    src: url('font/DMSans-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+/* ==========================================================================
+   2. Global Structural System Baseline Reset Rules
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    background-color: #f5f5f5;
+    color: #1a1a1a;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+}
+
+/* ==========================================================================
+   3. The Bento Grid Architecture (Desktop Configuration Layout)
+   ========================================================================== */
+.bento-container {
+    display: grid;
+    max-width: 1120px;
+    width: 100%;
+    /* Define a 4-column master structural grid map */
+    grid-template-columns: repeat(4, 1fr);
+    /* Auto rows height optimization creates vertical proportion stability */
+    grid-auto-rows: minmax(40px, auto);
+    gap: 1.75rem;
+    margin: auto;
+}
+
+/* ==========================================================================
+   4. Individual Bento Module Structural Layout Components
+   ========================================================================== */
+.bento-box {
+    border-radius: 12px;
+    padding: 2rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bento-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.bento-box h2 {
+    font-weight: 500;
+    font-size: 1.75rem;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+}
+
+.bento-box img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Box 1: Core Value Hero Segment --- */
+.box-hero {
+    background-color: #763cf2; /* Vibrant Core Purple */
+    color: #ffffff;
+    grid-column: 2 / span 2;
+    grid-row: 1 / span 4;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.box-hero h1 {
+    font-size: 3.5rem;
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+}
+
+.box-hero h1 span {
+    color: #ffca61; /* Soft Highlight Yellow accent */
+}
+
+.box-hero .stars-img {
+    max-width: 180px;
+}
+
+.box-hero p {
+    font-size: 1.1rem;
+    color: #e3d5ff;
+}
+
+/* --- Box 2: Supported Platform Matrix --- */
+.box-platforms {
+    background-color: #ffffff;
+    grid-column: 2 / span 1;
+    grid-row: 5 / span 3;
+    padding: 1.5rem;
+    gap: 1.5rem;
+}
+
+.box-platforms img {
+    width: 125%; /* Seamless frame overflow layout */
+    max-width: none;
+}
+
+.box-platforms h2 {
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+/* --- Box 3: Consistent Automated Posting Calendar --- */
+.box-schedule {
+    background-color: #ffca61; /* Balanced Core Accent Yellow */
+    grid-column: 3 / span 1;
+    grid-row: 5 / span 3;
+    padding: 1.5rem;
+    justify-content: flex-start;
+    gap: 1.25rem;
+}
+
+.box-schedule h2 {
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+.box-schedule img {
+    width: 105%;
+    max-width: none;
+}
+
+/* --- Box 4: Timing Performance Matrix --- */
+.box-timings {
+    background-color: #f7ebff; /* Soft pastel pink/purple */
+    grid-column: 4 / span 1;
+    grid-row: 1 / span 7;
+    gap: 1.5rem;
+}
+
+.box-timings h2 {
+    font-size: 1.6rem;
+    letter-spacing: -0.5px;
+}
+
+.box-timings p {
+    color: #4d4d4d;
+    font-size: 1rem;
+}
+
+/* --- Box 5: Content Copy Generation Hub --- */
+.box-growth {
+    background-color: #ffca61;
+    grid-column: 1 / span 1;
+    grid-row: 1 / span 4;
+    gap: 2rem;
+}
+
+.box-growth h2 {
+    font-size: 2rem;
+    letter-spacing: -1px;
+}
+
+/* --- Box 6: Interface Fast Shortcut Trigger --- */
+.box-create {
+    background-color: #ffffff;
+    grid-column: 1 / span 1;
+    grid-row: 5 / span 4;
+    gap: 1.5rem;
+}
+
+.box-create h2 {
+    font-size: 2rem;
+    letter-spacing: -1px;
+}
+
+/* --- Box 7: Metric Volume Trajectory System --- */
+.box-metrics {
+    background-color: #ffffff;
+    grid-column: 2 / span 1;
+    grid-row: 8 / span 1;
+    justify-content: flex-start;
+    gap: 1rem;
+}
+
+.box-metrics h2 {
+    font-size: 2.5rem;
+    letter-spacing: -1px;
+}
+
+.box-metrics img {
+    max-width: 180px;
+}
+
+/* --- Box 8: Follower Retention Tracker --- */
+.box-followers {
+    background-color: #763cf2;
+    color: #ffffff;
+    grid-column: 3 / span 2;
+    grid-row: 8 / span 1;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem 2rem;
+}
+
+.box-followers h2 {
+    font-size: 1.8rem;
+    letter-spacing: -0.5px;
+    flex: 1;
+}
+
+.box-followers img {
+    max-width: 200px;
+    flex: 1;
+}
+
+/* ==========================================================================
+   5. Footer Attributions
+   ========================================================================== */
+.attribution {
+    font-size: 0.75rem;
+    text-align: center;
+    margin-top: 2.5rem;
+    color: #7a7a7a;
+}
+
+.attribution a {
+    color: #763cf2;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* ==========================================================================
+   6. Fluid Mobile Responsive Engine Layout
+   ========================================================================== */
+@media (max-width: 900px) {
+    body {
+        padding: 1.5rem 1rem;
+    }
+
+    .bento-container {
+        /* Drop grid map down to a clean vertical cascade pipeline */
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+        gap: 1.25rem;
+    }
+
+    /* Override structural grid coordinates back to natural vertical layout flow */
+    .bento-box {
+        grid-column: auto !important;
+        grid-row: auto !important;
+        gap: 1.5rem;
+        padding: 2rem 1.5rem;
+    }
+
+    .box-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .box-platforms img, 
+    .box-schedule img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .box-followers {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .box-followers img {
+        order: 2;
+    }
+}
